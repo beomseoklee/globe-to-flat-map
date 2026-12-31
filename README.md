@@ -2,9 +2,15 @@
 
 Shows what a line on the globe looks like on a flat map.
 
+![London to Vancouver: the line curves up over Greenland on the flat map](docs/london-vancouver.png)
+
 Click two places on the globe, then **Show in the flat map**. The direct
 (great-circle) line between them usually looks curved there. Drag the flat map
 sideways if the line is split at its edge.
+
+Los Angeles to Tokyo, after dragging the flat map to centre the Pacific:
+
+![Los Angeles to Tokyo: one unbroken line across the Pacific](docs/los-angeles-tokyo.png)
 
 ## Run it
 
