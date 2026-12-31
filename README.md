@@ -2,6 +2,8 @@
 
 Shows what a line on the globe looks like on a flat map.
 
+**[Try the live demo](https://beomseoklee.github.io/globe-to-flat-map/)**
+
 ![London to Vancouver: the line curves up over Greenland on the flat map](docs/london-vancouver.png)
 
 Click two places on the globe, then **Show in the flat map**. The direct
@@ -27,8 +29,7 @@ npm run build
 ```
 
 `npm run build` checks the types and writes a static site to `dist/`. Every push
-to `main` tests, builds and deploys it to GitHub Pages at
-https://beomseoklee.github.io/globe-to-flat-map/.
+to `main` tests, builds and deploys it to GitHub Pages.
 
 ## Map data
 
