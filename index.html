@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Globe line</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Globe line</h1>
+      <p id="status" role="status"></p>
+      <div class="actions">
+        <button id="show" class="primary" disabled>Show in the flat map</button>
+        <button id="clear" disabled>Clear</button>
+      </div>
+    </header>
+    <main>
+      <figure class="globe">
+        <canvas id="globe" tabindex="0" aria-label="Globe. Click two places. Drag or use the arrow keys to turn it, and scroll to zoom."></canvas>
+        <figcaption>Drag to turn, scroll to zoom</figcaption>
+      </figure>
+      <figure class="flat">
+        <canvas id="flat" tabindex="0" aria-label="Flat map of the world. Drag or use the left and right arrow keys to move it sideways."></canvas>
+        <figcaption>Flat map (equirectangular). Drag sideways to move</figcaption>
+      </figure>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
