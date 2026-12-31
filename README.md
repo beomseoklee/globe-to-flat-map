@@ -26,8 +26,9 @@ npm test
 npm run build
 ```
 
-`npm run build` checks the types and writes a static site to `dist/`. To host
-it, use `npm run build` as the build command and `dist` as the output folder.
+`npm run build` checks the types and writes a static site to `dist/`. Every push
+to `main` tests, builds and deploys it to GitHub Pages at
+https://beomseoklee.github.io/globe-to-flat-map/.
 
 ## Map data
 
